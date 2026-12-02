@@ -27,7 +27,7 @@ I had previously experimented with a Plex Media Server, having installed the app
 | [Prowlarr](https://docs.linuxserver.io/images/docker-prowlarr/)       |                        Torrent indexer |
 | [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr)          |  Proxy to bypass Cloudflare protection |
 | [qBittorrent](https://docs.linuxserver.io/images/docker-qbittorrent/) |                      BitTorrent client |
-| [Maintainerr](https://github.com/jorenn92/Maintainerr)                |              Library management system |
+| [Maintainerr](https://github.com/Maintainerr/Maintainerr)             |              Library management system |
 | [Tautulli](https://docs.linuxserver.io/images/docker-tautulli/)       |              Monitor Plex Media Server |
 | [Wizarr](https://github.com/wizarrrr/wizarr)                          |         User invitation and management |
 | [Cloudflared](https://hub.docker.com/r/cloudflare/cloudflared)        |           Client for Cloudflare Tunnel |
